@@ -1,0 +1,253 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<LinearLayout
+		android:id="@+id/linear17"
+		android:layout_width="match_parent"
+		android:layout_height="60dp"
+		android:gravity="left|center_vertical"
+		android:orientation="horizontal">
+		<ImageView
+			android:id="@+id/imageview2"
+			android:layout_width="50dp"
+			android:layout_height="50dp"
+			android:layout_marginLeft="10dp"
+			android:padding="8dp"
+			android:src="@drawable/ic_arrow_back_black"
+			android:scaleType="centerCrop" />
+		<TextView
+			android:id="@+id/textview9"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:gravity="center_horizontal|center_vertical"
+			android:text="নামাজের সময় সূচি (বাংলাদেশ)"
+			android:textSize="16sp"
+			android:textColor="#FFFFFF"
+			android:layout_weight="1" />
+		<ImageView
+			android:id="@+id/imageview9"
+			android:layout_width="50dp"
+			android:layout_height="50dp"
+			android:layout_marginLeft="10dp"
+			android:layout_marginRight="10dp"
+			android:padding="8dp"
+			android:src="@drawable/ic_autorenew_black"
+			android:scaleType="centerCrop" />
+	</LinearLayout>
+	<LinearLayout
+		android:id="@+id/linear1"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:padding="15dp"
+		android:background="#000000"
+		android:gravity="center_horizontal|center_vertical"
+		android:orientation="vertical">
+		<TextView
+			android:id="@+id/textview10"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginBottom="20dp"
+			android:padding="8dp"
+			android:text="TextView"
+			android:textSize="25sp"
+			android:textColor="#18FFFF" />
+		<LinearLayout
+			android:id="@+id/linear21"
+			android:layout_width="match_parent"
+			android:layout_height="60dp"
+			android:padding="8dp"
+			android:background="#76FF03"
+			android:gravity="left|center_vertical"
+			android:orientation="horizontal">
+			<TextView
+				android:id="@+id/textview11"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:text="ফজর"
+				android:textSize="18sp"
+				android:textColor="#000000" />
+			<ImageView
+				android:id="@+id/imageview3"
+				android:layout_width="50dp"
+				android:layout_height="45dp"
+				android:layout_marginLeft="60dp"
+				android:layout_marginRight="60dp"
+				android:src="@drawable/asr"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/textview12"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:text="TextView"
+				android:textSize="12sp"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/linear20"
+			android:layout_width="match_parent"
+			android:layout_height="60dp"
+			android:padding="8dp"
+			android:background="#76FF03"
+			android:orientation="horizontal">
+			<TextView
+				android:id="@+id/textview13"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:text="সূর্যদয়"
+				android:textSize="18sp"
+				android:textColor="#000000" />
+			<ImageView
+				android:id="@+id/imageview4"
+				android:layout_width="50dp"
+				android:layout_height="45dp"
+				android:layout_marginLeft="60dp"
+				android:layout_marginRight="60dp"
+				android:src="@drawable/asr"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/textview14"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:text="TextView"
+				android:textSize="12sp"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/linear22"
+			android:layout_width="match_parent"
+			android:layout_height="60dp"
+			android:padding="8dp"
+			android:background="#76FF03"
+			android:orientation="horizontal">
+			<TextView
+				android:id="@+id/textview15"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:text="যোহর"
+				android:textSize="18sp"
+				android:textColor="#000000" />
+			<ImageView
+				android:id="@+id/imageview5"
+				android:layout_width="50dp"
+				android:layout_height="50dp"
+				android:layout_marginLeft="60dp"
+				android:layout_marginRight="60dp"
+				android:src="@drawable/juhor"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/textview19"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:text="TextView"
+				android:textSize="12sp"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/linear23"
+			android:layout_width="match_parent"
+			android:layout_height="60dp"
+			android:padding="8dp"
+			android:background="#76FF03"
+			android:orientation="horizontal">
+			<TextView
+				android:id="@+id/textview16"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:text="আসর"
+				android:textSize="18sp"
+				android:textColor="#000000" />
+			<ImageView
+				android:id="@+id/imageview6"
+				android:layout_width="50dp"
+				android:layout_height="50dp"
+				android:layout_marginLeft="60dp"
+				android:layout_marginRight="60dp"
+				android:src="@drawable/asar"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/textview20"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:text="TextView"
+				android:textSize="12sp"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/linear24"
+			android:layout_width="match_parent"
+			android:layout_height="60dp"
+			android:padding="8dp"
+			android:background="#76FF03"
+			android:orientation="horizontal">
+			<TextView
+				android:id="@+id/textview17"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:text="মাগরিব"
+				android:textSize="18sp"
+				android:textColor="#000000" />
+			<ImageView
+				android:id="@+id/imageview7"
+				android:layout_width="50dp"
+				android:layout_height="45dp"
+				android:layout_marginLeft="60dp"
+				android:layout_marginRight="60dp"
+				android:src="@drawable/magrib"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/textview21"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:text="TextView"
+				android:textSize="12sp"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/linear25"
+			android:layout_width="match_parent"
+			android:layout_height="60dp"
+			android:padding="8dp"
+			android:background="#76FF03"
+			android:orientation="horizontal">
+			<TextView
+				android:id="@+id/textview18"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:text="এশা    "
+				android:textSize="18sp"
+				android:textColor="#000000" />
+			<ImageView
+				android:id="@+id/imageview8"
+				android:layout_width="50dp"
+				android:layout_height="45dp"
+				android:layout_marginLeft="60dp"
+				android:layout_marginRight="60dp"
+				android:src="@drawable/isha"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/textview22"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:text="TextView"
+				android:textSize="12sp"
+				android:textColor="#000000" />
+		</LinearLayout>
+	</LinearLayout>
+</LinearLayout>

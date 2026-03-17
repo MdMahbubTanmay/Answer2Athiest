@@ -1,0 +1,229 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<LinearLayout
+		android:id="@+id/linear17"
+		android:layout_width="match_parent"
+		android:layout_height="60dp"
+		android:gravity="left|center_vertical"
+		android:orientation="horizontal">
+		<ImageView
+			android:id="@+id/imageview2"
+			android:layout_width="50dp"
+			android:layout_height="50dp"
+			android:layout_marginLeft="10dp"
+			android:padding="8dp"
+			android:src="@drawable/ic_arrow_back_black"
+			android:scaleType="centerCrop" />
+		<TextView
+			android:id="@+id/textview9"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:gravity="center_horizontal|center_vertical"
+			android:text="আমাদের সম্পর্কে বিস্তারিত"
+			android:textSize="16sp"
+			android:textColor="#FFFFFF"
+			android:layout_weight="1" />
+	</LinearLayout>
+	<LinearLayout
+		android:id="@+id/linear1"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:padding="8dp"
+		android:background="#000000"
+		android:gravity="top"
+		android:orientation="vertical">
+		<LinearLayout
+			android:id="@+id/linear9"
+			android:layout_width="260dp"
+			android:layout_height="170dp"
+			android:padding="10dp"
+			android:background="#2196F3"
+			android:gravity="left"
+			android:orientation="vertical"
+			android:layout_gravity="left">
+			<LinearLayout
+				android:id="@+id/linear10"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginBottom="5dp"
+				android:gravity="center_horizontal|center_vertical"
+				android:orientation="horizontal">
+				<TextView
+					android:id="@+id/textview14"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginTop="5dp"
+					android:text="Programme Information"
+					android:textSize="20sp"
+					android:textStyle="bold"
+					android:textColor="#FFFFFF" />
+			</LinearLayout>
+			<LinearLayout
+				android:id="@+id/linear12"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="left|center_vertical"
+				android:orientation="horizontal">
+				<TextView
+					android:id="@+id/textview17"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:padding="8dp"
+					android:text="Device Charge:"
+					android:textSize="14sp"
+					android:textStyle="bold"
+					android:textColor="#76FF03" />
+				<TextView
+					android:id="@+id/textview18"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Checking"
+					android:textSize="14sp"
+					android:textStyle="bold"
+					android:textColor="#76FF03" />
+				<TextView
+					android:id="@+id/textview28"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="%"
+					android:textSize="20sp"
+					android:textStyle="bold"
+					android:textColor="#76FF03" />
+			</LinearLayout>
+			<LinearLayout
+				android:id="@+id/linear13"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="left|center_vertical"
+				android:orientation="horizontal">
+				<TextView
+					android:id="@+id/textview19"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:padding="8dp"
+					android:text="Device Brand:"
+					android:textSize="11sp"
+					android:textStyle="bold"
+					android:textColor="#76FF03" />
+				<TextView
+					android:id="@+id/textview20"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Checking"
+					android:textSize="10sp"
+					android:textStyle="bold"
+					android:textColor="#76FF03" />
+			</LinearLayout>
+			<LinearLayout
+				android:id="@+id/linear16"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="left|center_vertical"
+				android:orientation="horizontal">
+				<TextView
+					android:id="@+id/textview25"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:padding="8dp"
+					android:text="Android Model:"
+					android:textSize="14sp"
+					android:textStyle="bold"
+					android:textColor="#76FF03" />
+				<TextView
+					android:id="@+id/textview27"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Android "
+					android:textSize="14sp"
+					android:textStyle="bold"
+					android:textColor="#76FF03" />
+				<TextView
+					android:id="@+id/textview26"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="%d"
+					android:textSize="14sp"
+					android:textStyle="bold"
+					android:textColor="#76FF03" />
+			</LinearLayout>
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/linear3"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:gravity="center_horizontal|center_vertical"
+			android:orientation="horizontal">
+			<TextView
+				android:id="@+id/textview3"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="©"
+				android:textSize="16sp"
+				android:textColor="#FFFFFF" />
+			<TextView
+				android:id="@+id/textview4"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginLeft="1dp"
+				android:text="Frommuslim.com"
+				android:textSize="12sp"
+				android:textColor="#80D8FF" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/linear2"
+			android:layout_width="match_parent"
+			android:layout_height="300dp"
+			android:padding="17dp"
+			android:background="#FFFFFF"
+			android:gravity="center_horizontal|center_vertical"
+			android:orientation="vertical"
+			android:layout_gravity="center_horizontal|center_vertical">
+			<TextView
+				android:id="@+id/textview2"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:text="Developers:"
+				android:textSize="16sp"
+				android:textStyle="bold"
+				android:textColor="#37474F" />
+			<Button
+				android:id="@+id/button2"
+				android:layout_width="match_parent"
+				android:layout_height="70dp"
+				android:layout_marginTop="10dp"
+				android:layout_marginBottom="15dp"
+				android:padding="8dp"
+				android:text="Md Mahbub Tanmay (Codding,Designing,Security)"
+				android:textSize="16sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+			<Button
+				android:id="@+id/button54"
+				android:layout_width="match_parent"
+				android:layout_height="70dp"
+				android:padding="8dp"
+				android:text="Md Mehedi Hasan (Questions,Answers,Online Support)"
+				android:textSize="16sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<Button
+			android:id="@+id/button1"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="10dp"
+			android:padding="8dp"
+			android:text="Contact Us"
+			android:textSize="18sp"
+			android:textStyle="bold"
+			android:textColor="#000000" />
+	</LinearLayout>
+</LinearLayout>

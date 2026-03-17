@@ -1,0 +1,130 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<LinearLayout
+		android:id="@+id/linear17"
+		android:layout_width="match_parent"
+		android:layout_height="60dp"
+		android:gravity="left|center_vertical"
+		android:orientation="horizontal">
+		<ImageView
+			android:id="@+id/imageview2"
+			android:layout_width="50dp"
+			android:layout_height="50dp"
+			android:layout_marginLeft="10dp"
+			android:padding="8dp"
+			android:src="@drawable/ic_arrow_back_black"
+			android:scaleType="centerCrop" />
+		<TextView
+			android:id="@+id/textview9"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:gravity="center_horizontal|center_vertical"
+			android:text="আয়াতুল কুরসি"
+			android:textSize="20sp"
+			android:textColor="#FFFFFF"
+			android:layout_weight="1" />
+		<ImageView
+			android:id="@+id/imageview5"
+			android:layout_width="50dp"
+			android:layout_height="50dp"
+			android:layout_marginLeft="10dp"
+			android:padding="8dp"
+			android:src="@drawable/ic_autorenew_black"
+			android:scaleType="centerCrop" />
+		<ImageView
+			android:id="@+id/imageview4"
+			android:layout_width="50dp"
+			android:layout_height="50dp"
+			android:layout_marginLeft="10dp"
+			android:layout_marginRight="10dp"
+			android:padding="8dp"
+			android:src="@drawable/ic_volume_down_black"
+			android:scaleType="centerCrop" />
+	</LinearLayout>
+	<LinearLayout
+		android:id="@+id/linear1"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:padding="20dp"
+		android:background="#000000"
+		android:gravity="center_horizontal|center_vertical"
+		android:orientation="vertical">
+		<ImageView
+			android:id="@+id/imageview6"
+			android:layout_width="250dp"
+			android:layout_height="250dp"
+			android:src="@drawable/ayatul"
+			android:scaleType="centerCrop" />
+		<LinearLayout
+			android:id="@+id/linear18"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			android:layout_marginTop="10dp"
+			android:padding="10dp"
+			android:gravity="top"
+			android:orientation="horizontal">
+			<ScrollView
+				android:id="@+id/vscroll1"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent">
+				<LinearLayout
+					android:id="@+id/linear19"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:padding="8dp"
+					android:gravity="left"
+					android:orientation="vertical">
+					<TextView
+						android:id="@+id/textview10"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="আরবি:- "
+						android:textSize="16sp"
+						android:textColor="#76FF03" />
+					<ImageView
+						android:id="@+id/imageview7"
+						android:layout_width="match_parent"
+						android:layout_height="350dp"
+						android:padding="8dp"
+						android:src="@drawable/qursiarbi"
+						android:scaleType="centerInside" />
+					<TextView
+						android:id="@+id/textview11"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="বাংলা উচ্চারণ:-"
+						android:textSize="14sp"
+						android:textColor="#76FF03" />
+					<ImageView
+						android:id="@+id/imageview8"
+						android:layout_width="match_parent"
+						android:layout_height="270dp"
+						android:padding="8dp"
+						android:src="@drawable/qursibangla"
+						android:scaleType="centerInside" />
+					<TextView
+						android:id="@+id/textview12"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="বাংলা অর্থ:-"
+						android:textSize="14sp"
+						android:textColor="#76FF03" />
+					<TextView
+						android:id="@+id/textview13"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:padding="8dp"
+						android:text="আল্লাহ ; তিনি ব্যতীত অন্য কোন (সত্য) উপাস্য নেই, তিনি চিরঞ্জীব, সব কিছুর ধারক। [১] তাঁকে তন্দ্রা ও নিদ্রা স্পর্শ করে না। আকাশ ও পৃথিবীতে যা কিছু আছে সমস্ত তাঁরই। কে আছে যে তাঁর অনুমতি ছাড়া তাঁর কাছে সুপারিশ করবে\? তাদের সম্মুখে ও পশ্চাতে যা কিছু আছে, তা তিনি অবগত আছেন। যা তিনি ইচ্ছা করেন, তা ছাড়া তাঁর জ্ঞানের কিছুই তারা আয়ত্ত করতে পারে না। তাঁর কুরসী [২] আকাশমন্ডলী ও পৃথিবী পরিব্যাপ্ত। আর সেগুলির রক্ষণাবেক্ষণ তাঁকে ক্লান্ত করে না। তিনি সুউচ্চ, মহামহিম।"
+						android:textSize="16sp"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+			</ScrollView>
+		</LinearLayout>
+	</LinearLayout>
+</LinearLayout>
